@@ -1,0 +1,6 @@
+model,accuracy_train_%,accuracy_%,precision_test%,recall_test%,f1_score_test%,total_params_M,trainable_params_M,train_minutes,cpu_ms_per_image
+AlexNet (scratch),61.75,52.42,54.02,52.42,51.98,57.09,57.09,33.82,11.66
+ResNet-50 (feature extraction),78.77,78.68,78.62,78.68,78.6,23.55,0.04,13.69,29.81
+ResNet-50 (fine-tuning),97.76,87.32,87.43,87.32,87.31,23.55,15.01,14.97,28.05
+EfficientNet-B0 (feature extraction),66.91,71.7,71.65,71.7,71.51,4.03,0.03,10.34,9.25
+EfficientNet-B0 (fine-tuning),92.43,86.3,86.2,86.3,86.18,4.03,3.18,11.42,14.18
